@@ -1,0 +1,114 @@
+230827 15:37:56 mysqld_safe mysqld from pid file /var/db/mysql/Razuning.pid ended
+230827 15:38:38 mysqld_safe Logging to '/var/db/mysql/Razuning.err'.
+230827 15:38:38 mysqld_safe Starting mysqld daemon with databases from /var/db/mysql
+2023-08-27 15:38:38 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2023-08-27 15:38:38 0 [Note] /usr/local/libexec/mysqld (mysqld 5.6.51) starting as process 820 ...
+2023-08-27 15:38:38 820 [Note] Plugin 'FEDERATED' is disabled.
+2023-08-27 15:38:39 820 [Note] InnoDB: Using atomics to ref count buffer pool pages
+2023-08-27 15:38:39 820 [Note] InnoDB: The InnoDB memory heap is disabled
+2023-08-27 15:38:39 820 [Note] InnoDB: Mutexes and rw_locks use GCC atomic builtins
+2023-08-27 15:38:39 820 [Note] InnoDB: Memory barrier is not used
+2023-08-27 15:38:39 820 [Note] InnoDB: Compressed tables use zlib 1.2.12
+2023-08-27 15:38:39 820 [Note] InnoDB: Not using CPU crc32 instructions
+2023-08-27 15:38:39 820 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2023-08-27 15:38:39 820 [Note] InnoDB: Completed initialization of buffer pool
+2023-08-27 15:38:39 820 [Note] InnoDB: Highest supported file format is Barracuda.
+2023-08-27 15:38:39 820 [Note] InnoDB: The log sequence numbers 1626007 and 1626007 in ibdata files do not match the log sequence number 1626017 in the ib_logfiles!
+2023-08-27 15:38:39 820 [Note] InnoDB: Database was not shutdown normally!
+2023-08-27 15:38:39 820 [Note] InnoDB: Starting crash recovery.
+2023-08-27 15:38:39 820 [Note] InnoDB: Reading tablespace information from the .ibd files...
+2023-08-27 15:38:39 820 [Note] InnoDB: Restoring possible half-written data pages 
+2023-08-27 15:38:39 820 [Note] InnoDB: from the doublewrite buffer...
+2023-08-27 15:38:39 820 [Note] InnoDB: 128 rollback segment(s) are active.
+2023-08-27 15:38:39 820 [Note] InnoDB: Waiting for purge to start
+2023-08-27 15:38:39 820 [Note] InnoDB: 5.6.51 started; log sequence number 1626017
+2023-08-27 15:38:39 820 [Note] RSA private key file not found: /var/db/mysql//private_key.pem. Some authentication plugins will not work.
+2023-08-27 15:38:39 820 [Note] RSA public key file not found: /var/db/mysql//public_key.pem. Some authentication plugins will not work.
+2023-08-27 15:38:39 820 [Note] Server hostname (bind-address): '*'; port: 3306
+2023-08-27 15:38:39 820 [Note] IPv6 is available.
+2023-08-27 15:38:39 820 [Note]   - '::' resolves to '::';
+2023-08-27 15:38:39 820 [Note] Server socket created on IP: '::'.
+2023-08-27 15:38:39 820 [Note] Event Scheduler: Loaded 0 events
+2023-08-27 15:38:39 820 [Note] /usr/local/libexec/mysqld: ready for connections.
+Version: '5.6.51'  socket: '/tmp/mysql.sock'  port: 3306  Source distribution
+2023-08-27 15:38:52 820 [Warning] IP address '192.168.0.29' could not be resolved: Name does not resolve
+2023-08-27 15:41:35 820 [Note] /usr/local/libexec/mysqld: Normal shutdown
+
+2023-08-27 15:41:35 820 [Note] Giving 2 client threads a chance to die gracefully
+2023-08-27 15:41:35 820 [Note] Event Scheduler: Purging the queue. 0 events
+2023-08-27 15:41:35 820 [Note] Shutting down slave threads
+2023-08-27 15:41:37 820 [Note] Forcefully disconnecting 0 remaining clients
+2023-08-27 15:41:37 820 [Note] Binlog end
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'partition'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'PERFORMANCE_SCHEMA'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_SYS_DATAFILES'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_SYS_TABLESPACES'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN_COLS'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_SYS_FOREIGN'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_SYS_FIELDS'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_SYS_COLUMNS'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_SYS_INDEXES'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_SYS_TABLESTATS'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_SYS_TABLES'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_FT_INDEX_TABLE'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_FT_INDEX_CACHE'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_FT_CONFIG'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_FT_BEING_DELETED'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_FT_DELETED'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_FT_DEFAULT_STOPWORD'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_METRICS'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_BUFFER_POOL_STATS'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE_LRU'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_BUFFER_PAGE'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX_RESET'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_CMP_PER_INDEX'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_CMPMEM_RESET'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_CMPMEM'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_CMP_RESET'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_CMP'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_LOCK_WAITS'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_LOCKS'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'INNODB_TRX'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'InnoDB'
+2023-08-27 15:41:37 820 [Note] InnoDB: FTS optimize thread exiting.
+2023-08-27 15:41:37 820 [Note] InnoDB: Starting shutdown...
+2023-08-27 15:41:37 820 [Note] InnoDB: Shutdown completed; log sequence number 1626027
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'BLACKHOLE'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'ARCHIVE'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'MRG_MYISAM'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'MyISAM'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'MEMORY'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'CSV'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'sha256_password'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'mysql_old_password'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'mysql_native_password'
+2023-08-27 15:41:37 820 [Note] Shutting down plugin 'binlog'
+2023-08-27 15:41:37 820 [Note] /usr/local/libexec/mysqld: Shutdown complete
+
+230827 15:41:37 mysqld_safe mysqld from pid file /var/db/mysql/Razuning.pid ended
+230827 15:42:18 mysqld_safe Logging to '/var/db/mysql/Razuning.err'.
+230827 15:42:18 mysqld_safe Starting mysqld daemon with databases from /var/db/mysql
+2023-08-27 15:42:19 0 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
+2023-08-27 15:42:19 0 [Note] /usr/local/libexec/mysqld (mysqld 5.6.51) starting as process 810 ...
+2023-08-27 15:42:19 810 [Note] Plugin 'FEDERATED' is disabled.
+2023-08-27 15:42:19 810 [Note] InnoDB: Using atomics to ref count buffer pool pages
+2023-08-27 15:42:19 810 [Note] InnoDB: The InnoDB memory heap is disabled
+2023-08-27 15:42:19 810 [Note] InnoDB: Mutexes and rw_locks use GCC atomic builtins
+2023-08-27 15:42:19 810 [Note] InnoDB: Memory barrier is not used
+2023-08-27 15:42:19 810 [Note] InnoDB: Compressed tables use zlib 1.2.12
+2023-08-27 15:42:19 810 [Note] InnoDB: Not using CPU crc32 instructions
+2023-08-27 15:42:19 810 [Note] InnoDB: Initializing buffer pool, size = 128.0M
+2023-08-27 15:42:19 810 [Note] InnoDB: Completed initialization of buffer pool
+2023-08-27 15:42:19 810 [Note] InnoDB: Highest supported file format is Barracuda.
+2023-08-27 15:42:19 810 [Note] InnoDB: 128 rollback segment(s) are active.
+2023-08-27 15:42:19 810 [Note] InnoDB: Waiting for purge to start
+2023-08-27 15:42:19 810 [Note] InnoDB: 5.6.51 started; log sequence number 1626027
+2023-08-27 15:42:19 810 [Note] RSA private key file not found: /var/db/mysql//private_key.pem. Some authentication plugins will not work.
+2023-08-27 15:42:19 810 [Note] RSA public key file not found: /var/db/mysql//public_key.pem. Some authentication plugins will not work.
+2023-08-27 15:42:19 810 [Note] Server hostname (bind-address): '*'; port: 3306
+2023-08-27 15:42:19 810 [Note] IPv6 is available.
+2023-08-27 15:42:19 810 [Note]   - '::' resolves to '::';
+2023-08-27 15:42:19 810 [Note] Server socket created on IP: '::'.
+2023-08-27 15:42:19 810 [Note] Event Scheduler: Loaded 0 events
+2023-08-27 15:42:19 810 [Note] /usr/local/libexec/mysqld: ready for connections.
+Version: '5.6.51'  socket: '/tmp/mysql.sock'  port: 3306  Source distribution
